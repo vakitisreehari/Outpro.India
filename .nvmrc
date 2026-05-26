@@ -1,0 +1,12 @@
+{
+  "name": "outpro-india-website",
+  "version": "1.0.0",
+  "description": "Corporate website for Outpro.India",
+  "engines": {
+    "node": ">=18.17.0",
+    "npm": ">=9.0.0"
+  },
+  "scripts": {
+    "preinstall": "node -e \"const v = parseInt(process.versions.node); const s = (v < 18) ? 'Node.js 18+ required' : (v >= 20 ? 'Node.js 20 supported!' : 'Node.js 18 LTS'); console.log(s);\""
+  }
+}
